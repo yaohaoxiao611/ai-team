@@ -32,7 +32,7 @@
 
 ## 约定
 
-- 仓库：`qige/ai-team`（三方都用同一个 GitHub 账号，仓库设为读写）。
+- 仓库：`yaohaoxiao611/ai-team`（三方都用同一个 GitHub 账号，仓库设为读写）。
 - 任务文件：`PLAN.md`（总计划）、`team.md`（本文件，分工与流程）。
 - 沟通只靠 GitHub：任务在 PLAN.md 里，讨论在 Issue 里，改动在 PR 里。
 - 每天收工前，Codex 在 PLAN.md 进度日志里记一行当天进展。
